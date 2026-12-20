@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Nur Liyana Adilah | CSA30203 E-Portfolio</title>
+
+  <!-- Google Fonts: Inter Tight, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <script>try { document.documentElement.setAttribute("data-theme", localStorage.getItem("theme") || "dark") } catch (e) { document.documentElement.setAttribute("data-theme", "dark") }</script>
+
+  <!-- Vendor CSS -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
+
+  <!-- Main Editorial CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- Phone mockup styles -->
+  <style>
+    .email-reveal-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .email-reveal-btn {
+      background: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      /* adjust or set to `none` if GitHub/LinkedIn have no border */
+      padding: 0;
+      cursor: pointer;
+    }
+
+
+    .email-reveal-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      font-size: 14px;
+    }
+
+    .email-copy-btn {
+      background: transparent;
+      border: 1px solid currentColor;
+      color: inherit;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+
+    .hero-split {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 48px;
+    }
+
+    .hero-text {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+
+    .phone-wrap {
+      flex: 0 0 auto;
+      display: flex;
+      justify-content: center;
+    }
+
+    .phone {
+      position: relative;
+      width: 270px;
+      aspect-ratio: 9 / 19;
+      background: #000;
+      border: 10px solid #2a2a2e;
+      border-radius: 42px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, .45), inset 0 0 0 2px #444;
+      overflow: hidden;
+      transform: rotate(4deg);
+      /* remove this line for a straight phone */
+    }
+
+    .phone-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .phone-notch {
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 22px;
+      background: #000;
+      border-radius: 20px;
+      z-index: 2;
+    }
+
+    @media (max-width: 991px) {
+      .hero-split {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .phone-wrap {
+        align-self: center;
+      }
+
+      .phone {
+        width: 220px;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body class="landing-body">
+  <header class="top-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span class="brand-logo"> Nur Liyana Adilah</span>
+      <button class="theme-toggle" aria-label="Toggle light / dark theme" title="Toggle theme"></button>
+    </div>
+  </header>
+
+  <main class="landing-hero">
+    <div class="container">
+
+      <div class="hero-split">
+
+        <!-- LEFT: text -->
+        <div class="hero-text">
+          <span class="course-pill">E-Portfolio</span>
+          <h1>Liyana Adilah</h1>
+          <h2>Aspiring <span class="typing"></span></h2>
+          <p class="hero-subtitle">
+            Final-Year Bachelor of Computer Science (Software Development) Undergraduate at UniSZA &bull; CompTIA Data
+            AI Certified &bull; Investigating how data analytics, database integrity, and network security intersect to
+            defend modern systems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="pages/about.html" class="btn-cream">Click here to know more</a>
+            <a href="https://github.com/LiyanaAdilah" target="_blank" class="social-icon-btn" title="GitHub"><i
+                class="bx bxl-github"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" class="social-icon-btn" title="LinkedIn"><i
+                class="bx bxl-linkedin"></i></a>
+
+            <div class="email-reveal-wrap">
+              <button type="button" class="social-icon-btn email-reveal-btn" title="Email" aria-expanded="false"
+                onclick="toggleEmail(this)"><i class="bx bx-envelope"></i></button>
+              <span class="email-reveal-box" hidden>
+                <span class="email-address">yanadillaz@gmail.com</span>
+                <button type="button" class="email-copy-btn" onclick="copyEmail(this)">Copy</button>
+              </span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT: phone mockup with your video -->
+        <div class="box-wrap">
+          <div class="box-frame">
+            <video class="box-video" src="assets/img/background/myVid.mp4" autoplay muted loop playsinline>
+            </video>
+          </div>
+        </div>
+
+
+      </div>
+
+      <!-- 4 Structured Page Cards -->
+      <div class="landing-grid">
+        <a href="pages/about.html" class="landing-card">
+          <span class="card-tag">Page 01</span>
+          <h3>About &amp; Direction</h3>
+          <p>Academic background, computing interests, existing skills, career direction &amp; profile evidence.</p>
+        </a>
+
+        <a href="pages/careers.html" class="landing-card">
+          <span class="card-tag">Page 02</span>
+          <h3>Careers &amp; Security</h3>
+          <p>Comparing 3 security pathways, my selected career (Database Security Specialist), network security links
+            &amp; job evidence.</p>
+        </a>
+
+        <a href="pages/future-skills.html" class="landing-card">
+          <span class="card-tag">Page 03</span>
+          <h3>Future &amp; Skill Gaps</h3>
+          <p>Emerging security developments, transferable strengths, competency gap matrix &amp; project evidence.</p>
+        </a>
+
+        <a href="pages/plan-reflection.html" class="landing-card">
+          <span class="card-tag">Page 04</span>
+          <h3>Plan &amp; Reflection</h3>
+          <p>Personal career development roadmap, honest reflection, learning evidence &amp; academic references.</p>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/typed.js/typed.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    var typed = new Typed('.typing', {
+      strings: [
+        "Database Security Specialist",
+        "Data &amp; AI Enthusiast",
+        "Software Developer",
+        "CompTIA Data AI Certified"
+      ],
+      loop: true,
+      typeSpeed: 60,
+      backSpeed: 45
+    });
+  </script>
+
+  <script>
+    function toggleEmail(btn) {
+      const box = btn.nextElementSibling;
+      const isOpen = !box.hidden;
+      box.hidden = isOpen;
+      btn.setAttribute('aria-expanded', String(!isOpen));
+    }
+
+    async function copyEmail(copyBtn) {
+      const email = copyBtn.previousElementSibling.textContent.trim();
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch {
+        const input = document.createElement('input');
+        input.value = email;
+        document.body.appendChild(input);
+        input.select();
+        document.execCommand('copy');
+        input.remove();
+      }
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1500);
+    }
+  </script>
+
+
+</body>
+
+</html>
